@@ -1,0 +1,194 @@
+[gd_scene load_steps=8 format=3 uid="uid://bjxmhbxjbavus"]
+
+[ext_resource type="Script" path="res://plugins/net/net_status_panel.gd" id="1_status"]
+[ext_resource type="Theme" uid="uid://dphev0gwjsvmx" path="res://theme/normal.tres" id="2_xt18d"]
+[ext_resource type="Texture2D" uid="uid://c1mstyly4qxj7" path="res://content/ui/loading/circle/rot.png" id="3_spin"]
+[ext_resource type="Texture2D" uid="uid://chrvappe4si1n" path="res://content/ui/loading/circle/orb.png" id="4_orb"]
+
+[sub_resource type="Animation" id="Animation_spin"]
+resource_name = "Spin"
+length = 1.05
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("WaitPanel/Center/Box/Icon/Rot:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.05),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 6.28318530717959]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_spin"]
+_data = {
+&"Spin": SubResource("Animation_spin")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_error"]
+content_margin_left = 24.0
+content_margin_top = 20.0
+content_margin_right = 24.0
+content_margin_bottom = 20.0
+bg_color = Color(0.0784314, 0.0509804, 0.0588235, 0.960784)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.686275, 0.270588, 0.290196, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.5)
+shadow_size = 14
+
+[node name="NetStatus" type="CanvasLayer" unique_id=590933396]
+layer = 20
+script = ExtResource("1_status")
+
+[node name="Layer" type="Control" parent="." unique_id=958791334]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("2_xt18d")
+
+[node name="WaitPanel" type="Control" parent="Layer" unique_id=808173369]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Dim" type="ColorRect" parent="Layer/WaitPanel" unique_id=461632481]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.55)
+
+[node name="Center" type="CenterContainer" parent="Layer/WaitPanel" unique_id=249922337]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Box" type="VBoxContainer" parent="Layer/WaitPanel/Center" unique_id=1691477281]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="Icon" type="Control" parent="Layer/WaitPanel/Center/Box" unique_id=2132438658]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+
+[node name="Rot" type="TextureRect" parent="Layer/WaitPanel/Center/Box/Icon" unique_id=1835721748]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 96.0
+offset_bottom = 96.0
+pivot_offset = Vector2(48, 48)
+mouse_filter = 2
+texture = ExtResource("3_spin")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Orb" type="TextureRect" parent="Layer/WaitPanel/Center/Box/Icon" unique_id=1294287503]
+layout_mode = 0
+offset_right = 96.0
+offset_bottom = 96.0
+mouse_filter = 2
+texture = ExtResource("4_orb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="WaitLabel" type="Label" parent="Layer/WaitPanel/Center/Box" unique_id=1316800770]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 28
+text = "等待对端输入…"
+horizontal_alignment = 1
+
+[node name="WaitDetail" type="Label" parent="Layer/WaitPanel/Center/Box" unique_id=157648813]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(560, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.780392, 0.803922, 0.858824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Layer" unique_id=289316575]
+libraries/ = SubResource("AnimationLibrary_spin")
+autoplay = &"Spin"
+
+[node name="ErrorPanel" type="PanelContainer" parent="Layer" unique_id=1414236876]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -100.0
+offset_right = 300.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_error")
+
+[node name="Box" type="VBoxContainer" parent="Layer/ErrorPanel" unique_id=135900650]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ErrorTitle" type="Label" parent="Layer/ErrorPanel/Box" unique_id=523084524]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "联机已中断"
+horizontal_alignment = 1
+
+[node name="ErrorDetail" type="Label" parent="Layer/ErrorPanel/Box" unique_id=1449323460]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.760784, 0.780392, 0.831373, 1)
+theme_override_font_sizes/font_size = 14
+text = "说明"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ErrorButtons" type="HBoxContainer" parent="Layer/ErrorPanel/Box" unique_id=1708402501]
+layout_mode = 2
+alignment = 1
+
+[node name="ExitButton" type="Button" parent="Layer/ErrorPanel/Box/ErrorButtons" unique_id=1442777013]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 40)
+layout_mode = 2
+text = "退出联机"

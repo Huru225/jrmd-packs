@@ -1,0 +1,22 @@
+[
+  {
+    "name": "huru:settle_round",
+    "type": "action",
+    "category": "实体",
+    "label": "直接结算本回合;胜方: {winner};击杀者: {killer}",
+    "params": [
+      {"name": "winner", "type": "dropdown", "default": "施放者", "label": "胜方",
+       "options": ["施放者", "目标", "玩家1", "玩家2", "血量更高者"]},
+      {"name": "target", "type": "node", "default": "", "label": "目标(选「目标」时才用)"},
+      {"name": "killer", "type": "dropdown", "default": "施放者", "label": "击杀者",
+       "options": ["施放者", "目标", "不记录"]}
+    ]
+  },
+  {
+    "name": "huru:round_settled",
+    "type": "value",
+    "category": "实体",
+    "label": "本回合已结算",
+    "params": []
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "id": "huru:ufe",
+  "name": "UFE 插件",
+  "authors": ["Huru225"],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "UFE 导出数据的运行时：按角色缓存 sprites.json / animations.json 与纹理，并提供基于碎片拼合的合成渲染器。核心只按路径 extends 它，没有全局类名，也不注册 autoload；包缺失时依赖它的移植角色包整包不装载。",
+  "abi": 1,
+  "provides": {
+    "ufe:api": {"slot": "service", "path": "ufe_data_cache.gd"},
+    "renderer:composite": {"slot": "renderer", "path": "composite_renderer_entity.gd"}
+  },
+  "optional": true
+}

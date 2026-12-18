@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.godot/

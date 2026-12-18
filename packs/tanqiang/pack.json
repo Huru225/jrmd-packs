@@ -1,0 +1,15 @@
+{
+  "id": "yukariender:tanqiang",
+  "name": "弹墙",
+  "authors": ["八云紫Ender"],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "用八云紫Ender的代码改的",
+  "abi": 1,
+  "provides": {
+    "yukariender:apply_wall_rebound": {"slot": "block", "path": "blocks/apply_wall_rebound.gd"},
+    "yukariender:clear_wall_rebound": {"slot": "block", "path": "blocks/clear_wall_rebound.gd"},
+    "yukariender:wall_rebound": {"slot": "component", "path": "components/wall_rebound.gd"}
+  },
+  "optional": true
+}

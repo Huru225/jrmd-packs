@@ -1,0 +1,19 @@
+{
+  "id": "huru:kihan_ported",
+  "name": "KiHan 移植运行时",
+  "authors": ["Huru225"],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "移植角色的通用战斗状态机与脱手攻击运行时。角色脚本只留薄壳，战斗数据来自各自目录的 ufe/combat_data.json 与 ufe/items.json。按路径 extends ufe 包，所以依赖它的 ufe:api；ufe 不在时整包不装载。",
+  "abi": 1,
+  "provides": {
+	"kihan:api": {"slot": "service", "path": "kihan_combat_entity.gd"}
+  },
+  "requires": [
+	{"capability": "ufe:api"}
+  ],
+  "path_aliases": {
+	"res://plugins/ufe/": "huru:ufe"
+  },
+  "optional": true
+}

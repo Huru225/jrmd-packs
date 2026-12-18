@@ -1,0 +1,16 @@
+{
+  "id": "tessera:shards",
+  "name": "Tessera 分块图集",
+  "authors": ["Huru225"],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "打包期把角色与特效的帧切成块装进页图集，运行时按块绘制；两种后端：逐块 Sprite 与网格 mesh（所有页装进一张 Texture2DArray）。核心只在建立渲染节点与水面倒影取帧时要一次，其余全部在本包内。",
+  "abi": 1,
+  "provides": {
+	"tessera:frame_canvas": {"slot": "service", "path": "runtime.gd"},
+	"tessera:sprite_ready": {"slot": "hook", "path": "runtime.gd"},
+	"tessera:effects_ready": {"slot": "hook", "path": "runtime.gd"}
+  },
+  "ship": true,
+  "optional": true
+}

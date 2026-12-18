@@ -1,0 +1,13 @@
+{
+  "id": "huru:net",
+  "name": "联机对战",
+  "authors": ["Huru225"],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "锁步对联机：EasyTier 传输、握手与插件集比对、输入延迟落帧、哈希对账与状态同步。核心只保留会话空接口与锁步闸门，其余全在包内；大厅、局内状态面板与自动化开局也归本包。",
+  "abi": 1,
+  "provides": {
+    "net:api": {"slot": "service", "path": "runtime.gd"}
+  },
+  "optional": true
+}

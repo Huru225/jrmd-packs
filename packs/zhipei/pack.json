@@ -1,0 +1,13 @@
+{
+  "id": "yukariender:zhipei",
+  "name": "支配",
+  "authors": ["八云紫Ender"],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "用八云紫Ender的代码改的",
+  "abi": 1,
+  "provides": {
+    "yukariender:dominate_entity": {"slot": "block", "path": "blocks/dominate_entity.gd"}
+  },
+  "optional": true
+}

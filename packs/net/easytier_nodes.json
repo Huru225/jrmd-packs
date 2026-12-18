@@ -1,0 +1,117 @@
+{
+	"version": 1,
+	"updated": "2026-11-11",
+	"note": "两端使用同一份节点池：同一口令的两台机器连同一批会合点，才可能在其中一台上碰面并打洞。core 为首选的三台，其余为备选，enabled 为 false 的不参与。",
+	"stun_servers": [
+		"stun.easytier.cn",
+		"stun.miwifi.com",
+		"stun.chat.bilibili.com"
+	],
+	"nodes": [
+		{
+			"id": "chongqing",
+			"addr": "tcp://183.230.36.171:11010",
+			"name": "重庆移动跨网专线",
+			"core": true,
+			"enabled": true,
+			"note": "跨网专线，电信与移动两侧的延迟接近，适合当双方共用的首选"
+		},
+		{
+			"id": "sumnight",
+			"addr": "tcp://et.sumnight.top:11010",
+			"name": "夏夜 上海BGP",
+			"core": true,
+			"enabled": true,
+			"note": "BGP 多线；中转限速 500kb，本作上行约 2KB/s，不受影响"
+		},
+		{
+			"id": "basd",
+			"addr": "udp://et.basd1.de:11010",
+			"name": "宇智波希 枣庄BGP",
+			"core": true,
+			"enabled": true,
+			"note": "北方 BGP，补上南方节点覆盖不到的线路"
+		},
+		{
+			"id": "weiai",
+			"addr": "tcp://easytier.weiai.org.cn:11010",
+			"name": "为爱唯爱 厦门电信",
+			"enabled": true
+		},
+		{
+			"id": "haibo",
+			"addr": "tcp://225284.xyz:11010",
+			"name": "海波 上海电信",
+			"enabled": true
+		},
+		{
+			"id": "vomiku",
+			"addr": "tcp://sh.vomiku.com:7910",
+			"name": "Vomiku 上海",
+			"enabled": true
+		},
+		{
+			"id": "relay",
+			"addr": "wss://api.udbbs.top/relay/",
+			"name": "自建 WSS 中继",
+			"enabled": true,
+			"note": "打洞与公网节点都不可用时的兜底，只走这一条时延迟最高"
+		},
+		{
+			"id": "lctn",
+			"addr": "wss://et-public.lctn.site",
+			"name": "凉城听暖 云南联通",
+			"enabled": false,
+			"note": "Windows 版 EasyTier 2.7.0 连该 wss 节点会 panic"
+		},
+		{
+			"id": "lctn_top",
+			"addr": "wss://et-public.lctn.top",
+			"name": "凉城听暖 备用",
+			"enabled": false,
+			"note": "Windows 版 EasyTier 2.7.0 连该 wss 节点会 panic"
+		},
+		{
+			"id": "chinokou",
+			"addr": "wss://et.chinokou.cn",
+			"name": "ChinoKou EdgeOne",
+			"enabled": false,
+			"note": "Windows 版 EasyTier 2.7.0 连该 wss 节点会 panic"
+		},
+		{
+			"id": "official",
+			"addr": "tcp://public.easytier.top:11010",
+			"name": "EasyTier 官方站",
+			"enabled": false,
+			"note": "2026-11-11 本机实测 DNS 解析不到"
+		},
+		{
+			"id": "official2",
+			"addr": "tcp://public2.easytier.top:11010",
+			"name": "EasyTier 官方站 2",
+			"enabled": false,
+			"note": "2026-11-11 本机实测 DNS 解析不到"
+		},
+		{
+			"id": "official_cn",
+			"addr": "tcp://public.easytier.cn:11010",
+			"name": "EasyTier 官方站 3",
+			"enabled": false,
+			"note": "2026-11-11 本机实测 DNS 解析不到"
+		},
+		{
+			"id": "qicwken",
+			"addr": "txt://net.qicwken.top",
+			"name": "Qicwken 南昌家宽",
+			"enabled": false,
+			"note": "本机实测超时"
+		},
+		{
+			"id": "us",
+			"addr": "udp://us01.225284.xyz:11010",
+			"name": "海波 美国",
+			"enabled": false,
+			"note": "海外节点，本机实测 578ms"
+		}
+	]
+}

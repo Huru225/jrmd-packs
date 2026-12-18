@@ -1,0 +1,13 @@
+{
+  "id": "huru:talk",
+  "name": "Talk 对话",
+  "authors": ["Huru225"],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "RPG 式对话引擎：文本 DSL、打字机、分支与立绘层。核心不引用本包任何符号，只通过服务 talk:api 取场景与入口；立绘与角色表都在包内。",
+  "abi": 1,
+  "provides": {
+    "talk:api": {"slot": "service", "path": "runtime.gd"}
+  },
+  "optional": true
+}

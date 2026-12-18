@@ -1,0 +1,24 @@
+[
+  {
+    "name": "yukariender:apply_wall_rebound",
+    "type": "action",
+    "category": "实体",
+    "label": "给 {target} 挂弹墙",
+    "params": [
+      {"name": "target", "type": "node", "default": "", "label": "目标"},
+      {"name": "ratio", "type": "number", "default": 0.7, "label": "反弹速度比例"},
+      {"name": "lift", "type": "number", "default": 320.0, "label": "最低向上速度"},
+      {"name": "air_resistance", "type": "number", "default": 1.2, "label": "空中阻力"},
+      {"name": "duration", "type": "number", "default": 2.0, "label": "有效时间"}
+    ]
+  },
+  {
+    "name": "yukariender:clear_wall_rebound",
+    "type": "action",
+    "category": "实体",
+    "label": "移除 {target} 的弹墙",
+    "params": [
+      {"name": "target", "type": "node", "default": "", "label": "目标"}
+    ]
+  }
+]

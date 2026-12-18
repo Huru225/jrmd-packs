@@ -1,0 +1,203 @@
+[gd_scene load_steps=5 format=3 uid="uid://bhcj5gv1m5jka"]
+
+[ext_resource type="Theme" uid="uid://dphev0gwjsvmx" path="res://theme/normal.tres" id="1_7xcsy"]
+[ext_resource type="Texture2D" uid="uid://caiue4fcecxk" path="res://content/ui/net_lobby/bg_netlobby.png" id="3_4682g"]
+[ext_resource type="Texture2D" uid="uid://dd26bxircdgyp" path="res://content/ui/char_select/iconSlot.png" id="4_30d1v"]
+[ext_resource type="Texture2D" uid="uid://b80y8p7pwg6c6" path="res://content/entities/base/portraits/icon_idle.png" id="5_6316n"]
+
+[node name="NetLobby" type="Control" unique_id=1848725512]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_7xcsy")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1388525701]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_4682g")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Main" type="Control" parent="." unique_id=1073053258]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Player1" type="Control" parent="Main" unique_id=1932399191]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+grow_vertical = 2
+
+[node name="Info" type="TextureRect" parent="Main/Player1" unique_id=1154208843]
+layout_mode = 1
+offset_left = 48.0
+offset_top = 48.0
+offset_right = 128.0
+offset_bottom = 128.0
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("4_30d1v")
+
+[node name="TextureRect" type="TextureRect" parent="Main/Player1/Info" unique_id=1907182068]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -35.0
+offset_top = -35.0
+offset_right = 35.0
+offset_bottom = 35.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_6316n")
+
+[node name="Name" type="Label" parent="Main/Player1/Info" unique_id=834575718]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 8.0
+offset_right = 400.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0.93, 0.93, 0.93, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 24
+text = "小作坊大投入"
+
+[node name="Level" type="Label" parent="Main/Player1/Info" unique_id=2031770221]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 40.0
+offset_right = 400.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.7833333, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 18
+text = "Lv.114514"
+
+[node name="Player2" type="Control" parent="Main" unique_id=1631387735]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Info" type="TextureRect" parent="Main/Player2" unique_id=941411187]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -128.0
+offset_top = 48.0
+offset_right = -48.0
+offset_bottom = 128.0
+grow_horizontal = 0
+scale = Vector2(1.2, 1.2)
+pivot_offset = Vector2(80, 0)
+texture = ExtResource("4_30d1v")
+
+[node name="TextureRect" type="TextureRect" parent="Main/Player2/Info" unique_id=1402310905]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -35.0
+offset_top = -35.0
+offset_right = 35.0
+offset_bottom = 35.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_6316n")
+
+[node name="Name" type="Label" parent="Main/Player2/Info" unique_id=1805997052]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -399.99997
+offset_top = 6.6666665
+offset_right = -87.99997
+offset_bottom = 38.666668
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.93, 0.93, 0.93, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 24
+text = "大作坊小投入"
+horizontal_alignment = 2
+
+[node name="Level" type="Label" parent="Main/Player2/Info" unique_id=656746250]
+layout_mode = 0
+offset_left = -319.99997
+offset_top = 40.0
+offset_right = -7.9999695
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.7833333, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 18
+text = "Lv.114514"
+horizontal_alignment = 2
+
+[node name="Control" type="Control" parent="Main" unique_id=1028170585]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="StartButton" type="Button" parent="Main/Control" unique_id=1187484889]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -91.5
+offset_top = -110.0
+offset_right = 91.5
+offset_bottom = -35.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(91, 37)
+text = "开战"
+
+[node name="TokenEdit" type="LineEdit" parent="Main/Control" unique_id=729961194]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -180.0
+offset_top = -160.0
+offset_right = 180.0
+offset_bottom = -112.0
+grow_horizontal = 2
+grow_vertical = 0
+placeholder_text = "粘贴对方发来的口令"
+alignment = 1
+max_length = 40
