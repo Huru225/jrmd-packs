@@ -3,10 +3,11 @@
 《假人慢打》扩展包仓库（多包一仓，只放源文件）。
 
 [![deploy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FHuru225%2Fjrmd-actions%2Fmain%2Fbadge.json)](https://github.com/Huru225/jrmd-actions/actions)
+[![indexed](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FHuru225%2Fjrmd-actions%2Fmain%2Fstatus%2FHuru225__jrmd-packs.json)](https://github.com/Huru225/jrmd-actions)
 
 - `packs/<目录>/`：包源文件，每个目录一份 `pack.json`
 - 仓库 topic：`jrmd-pack`（`Huru225/jrmd-actions` 按这个标签自动发现）
-- 构建产物、Release 与快照都在 `Huru225/jrmd-actions`：
-  `https://raw.githubusercontent.com/Huru225/jrmd-actions/main/generated/packs.json`
+- 索引与收录状态在 `Huru225/jrmd-actions`：`generated/packs.json` / `status/Huru225__jrmd-packs.json`
+- 本仓不放任何构建产物；安装时客户端按 `pack.json` 取（仓库文件走 codeload 整仓快照，声明 `release_artifacts` 的走作者 Release 附件）
 
-改包请升 `version_code`；同一个版本号内容变化会被构建拒绝。隐藏项、`.godot`、缓存、符号链接不进包。
+改包请升 `version_code`。包目录内容哈希会写进索引，客户端装完比对。
