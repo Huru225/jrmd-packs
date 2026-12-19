@@ -6,6 +6,7 @@
   "version_name": "1.0.0",
   "description": "在任意时刻直接结算本回合，胜方与击杀者可自选；走引擎既有的回合收尾路径，继承与换人顺序与正常判定一致",
   "abi": 1,
+  "types": ["block"],
   "provides": {
     "huru:settle_round": {"slot": "block", "path": "blocks/settle_round.gd"},
     "huru:round_settled": {"slot": "block", "path": "blocks/round_settled.gd"}

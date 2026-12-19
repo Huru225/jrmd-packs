@@ -6,13 +6,11 @@
 [ext_resource type="Texture2D" path="res://plugins/huru__duel/2.png" id="4_aph1p"]
 [ext_resource type="Texture2D" path="res://plugins/huru__duel/1.png" id="5_44mhc"]
 [ext_resource type="Texture2D" path="res://plugins/huru__duel/0.png" id="6_q28ch"]
-[ext_resource type="AudioStream" path="res://plugins/huru__duel/终极战斗序曲.ogg" id="7_bgm"]
 
 [node name="Duel" type="Sprite2D" unique_id=1935555119]
 scale = Vector2(1.24684, 1.24684)
 texture = ExtResource("1_7xmtb")
 script = ExtResource("2_1m284")
-bgm = ExtResource("7_bgm")
 
 [node name="Sky" type="Parallax2D" parent="." unique_id=186810809]
 scroll_scale = Vector2(0.1, 1)
