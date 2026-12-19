@@ -4,4 +4,4 @@ extends RefCounted
 
 func setup(registry) -> void:
 	var dir: String = (get_script() as Script).resource_path.get_base_dir()
-	registry.register_stage("huru:duel", "决斗场", dir + "/duel.tscn", 60)
+	registry.register_stage("huru_stage:duel", "决斗场", dir + "/duel.tscn", 60)

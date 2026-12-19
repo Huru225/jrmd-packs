@@ -1,7 +1,7 @@
 # 决斗场
 
 KiHan 场景移植
-命名空间 `huru` · 包 id `huru:duel`
+命名空间 `huru_stage` · 包 id `huru_stage:duel`
 
 ## 署名与来源
 
