@@ -1,0 +1,14 @@
+{
+  "id": "huru:duel",
+  "name": "决斗场",
+  "authors": ["Huru225"],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "多层视差背景的决斗场舞台，自带背景音乐；安装后加入随机选图池",
+  "abi": 1,
+  "types": ["stage"],
+  "provides": {
+    "huru:duel_stage": {"slot": "stage", "path": "duel.tscn"}
+  },
+  "optional": true
+}
