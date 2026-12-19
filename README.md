@@ -11,3 +11,5 @@
 - 本仓不放任何构建产物；安装时客户端按 `pack.json` 取（仓库文件走 codeload 整仓快照，声明 `release_artifacts` 的走作者 Release 附件）
 
 改包请升 `version_code`。包目录内容哈希会写进索引，客户端装完比对。
+
+包目录可放 `.jrmdignore`（类似 `.gitignore`，支持 `#` 注释、`!` 反选、结尾 `/` 只匹配目录、`*` / `**` / `?`）；命中的文件不进哈希、校验、打包与安装，例如排除 `atlas/`、`*.bak_launch`。`pack.json` 与 `.jrmdignore` 本身不会被忽略。
