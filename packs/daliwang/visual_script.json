@@ -1,0 +1,5582 @@
+{
+	"blocks": [
+		{
+			"id": 332.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "s1",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": 1714.79992675781,
+				"y": -44.8731384277344
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 292.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 292.0,
+			"inner_block_ids": [
+				296.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 314.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 293.0
+			}
+		},
+		{
+			"id": 296.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "slide",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"g": 0.0,
+				"m": "facing",
+				"r": {
+					"x": 6.0,
+					"y": 0.0
+				},
+				"v": {
+					"x": 4000.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 314.0,
+			"inner_block_ids": [
+				323.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 306.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 340.0
+			}
+		},
+		{
+			"id": 323.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "slide",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"g": 0.0,
+				"m": "facing",
+				"r": {
+					"x": 0.0,
+					"y": 0.0
+				},
+				"v": {
+					"x": 1600.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 306.0,
+			"inner_block_ids": [
+				311.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 343.0
+			}
+		},
+		{
+			"id": 311.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "slide",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"g": 0.0,
+				"m": "facing",
+				"r": {
+					"x": 10.0,
+					"y": 0.0
+				},
+				"v": {
+					"x": 800.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 345.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "s1",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": 1714.79992675781,
+				"y": -44.8731384277344
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 293.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "1"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 329.0
+			}
+		},
+		{
+			"id": 329.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_frame_idx",
+			"output_label": "当前帧",
+			"output_name": "frame_idx",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 309.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 340.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "2"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 341.0
+			}
+		},
+		{
+			"id": 341.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_frame_idx",
+			"output_label": "当前帧",
+			"output_name": "frame_idx",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 342.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 343.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "4"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 344.0
+			}
+		},
+		{
+			"id": 344.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_frame_idx",
+			"output_label": "当前帧",
+			"output_name": "frame_idx",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 345.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 276.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_press_input",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"key": 1.0
+			},
+			"position": {
+				"x": 766.0,
+				"y": -914.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 277.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 277.0,
+			"inner_block_ids": [
+				283.0,
+				284.0,
+				325.0,
+				346.0,
+				326.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 278.0
+			}
+		},
+		{
+			"id": 278.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "或",
+				"right": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 279.0,
+				"right": 281.0
+			}
+		},
+		{
+			"id": 281.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "move"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 282.0
+			}
+		},
+		{
+			"id": 282.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 279.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "idle"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 280.0
+			}
+		},
+		{
+			"id": 280.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 283.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "turn_by_input",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 284.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 284.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "s1"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 325.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 325.0,
+			"inner_block_ids": [
+				327.0,
+				328.0
+			],
+			"inner_else_ids": [
+				285.0,
+				286.0,
+				347.0
+			],
+			"is_var_ref": false,
+			"name": "if_else",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 346.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 326.0
+			}
+		},
+		{
+			"id": 326.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "timer_alive",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"cd_id": 1.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 327.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "set_cd",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"cd": 12.0,
+				"cd_id": 1.0,
+				"slot_id": 1.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 328.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 328.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "set_timer",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"cd": 0.0,
+				"cd_id": 1.0,
+				"cd_max": 0.0,
+				"slot_id": 1.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 285.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "set_cd",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"cd": 8.0,
+				"cd_id": 1.0,
+				"slot_id": -1.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 286.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 286.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "set_timer",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"cd": 3.0,
+				"cd_id": 1.0,
+				"cd_max": 3.0,
+				"slot_id": 1.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 347.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 346.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "set_entity_modifiers",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"caster": "",
+				"d": -2.0,
+				"pow": 1.0,
+				"target": "",
+				"type": "customBodyState"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 326.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 347.0
+			}
+		},
+		{
+			"id": 347.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "self_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 304.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_exit",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "s1"
+			},
+			"position": {
+				"x": -529.0,
+				"y": -275.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 312.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 305.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "idle"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 348.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 312.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "slide",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"g": 0.0,
+				"m": "facing",
+				"r": {
+					"x": 0.0,
+					"y": 0.0
+				},
+				"v": {
+					"x": 0.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 305.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 348.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "set_entity_modifiers",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"caster": "",
+				"d": -2.0,
+				"pow": 0.0,
+				"target": "",
+				"type": "customBodyState"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 350.0
+			}
+		},
+		{
+			"id": 350.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "self_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 376.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "idle"
+			},
+			"position": {
+				"x": 1221.0,
+				"y": 21.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 377.0
+			}
+		},
+		{
+			"id": 377.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 378.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "或",
+				"right": ""
+			},
+			"position": {
+				"x": 1222.0,
+				"y": -4.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 379.0,
+				"right": 381.0
+			}
+		},
+		{
+			"id": 379.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "idle"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 380.0
+			}
+		},
+		{
+			"id": 380.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 381.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "move"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 382.0
+			}
+		},
+		{
+			"id": 382.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 351.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_press_input",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"key": 2.0
+			},
+			"position": {
+				"x": 1988.0,
+				"y": -918.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 352.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 352.0,
+			"inner_block_ids": [
+				358.0,
+				359.0,
+				361.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 353.0
+			}
+		},
+		{
+			"id": 358.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "turn_by_input",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 359.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 359.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "s2"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 361.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 361.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "set_entity_modifiers",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"caster": "",
+				"d": -2.0,
+				"pow": 2.0,
+				"target": "",
+				"type": "customBodyState"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 368.0
+			}
+		},
+		{
+			"id": 368.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "self_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 353.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "或",
+				"right": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 354.0,
+				"right": 356.0
+			}
+		},
+		{
+			"id": 356.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "move"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 357.0
+			}
+		},
+		{
+			"id": 357.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 354.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "idle"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 355.0
+			}
+		},
+		{
+			"id": 355.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 389.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_hit",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": 1995.0,
+				"y": -621.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 375.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 375.0,
+			"inner_block_ids": [
+				388.0,
+				390.0,
+				391.0,
+				392.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 384.0
+			}
+		},
+		{
+			"id": 384.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "s2"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 385.0
+			}
+		},
+		{
+			"id": 385.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 388.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "print",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"text": "被打了：防反"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 390.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 390.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "move_pos3d_immd",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"pos": {
+					"x": 0.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 391.0,
+			"type": "ACTION",
+			"value_slots": {
+				"pos": 391.0
+			}
+		},
+		{
+			"id": 391.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "get_entity_data",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"data_type": "position_3d",
+				"entity": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 392.0,
+			"type": "VALUE",
+			"value_slots": {
+				"entity": 392.0
+			}
+		},
+		{
+			"id": 392.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_entity",
+			"output_label": "实体",
+			"output_name": "entity",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 389.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 394.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_a_entity_create",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -1367.1396484375,
+				"y": -694.259399414063
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 395.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 395.0,
+			"inner_block_ids": [
+				401.0,
+				402.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 396.0
+			}
+		},
+		{
+			"id": 396.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "is_ourside_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"entity": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"entity": 397.0
+			}
+		},
+		{
+			"id": 397.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_entity",
+			"output_label": "实体",
+			"output_name": "entity",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 394.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 401.0,
+			"inner_block_ids": [
+				398.0,
+				403.0,
+				399.0,
+				404.0,
+				405.0,
+				400.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 402.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 402.0
+			}
+		},
+		{
+			"id": 402.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "a_have_b",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"a": "",
+				"b": "liudehua"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"a": 403.0
+			}
+		},
+		{
+			"id": 398.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "move_entity_pos3d_immd",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"pos": {
+					"x": 0.0,
+					"y": 0.0,
+					"z": 0.0
+				},
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 403.0,
+			"type": "ACTION",
+			"value_slots": {
+				"pos": 405.0,
+				"target": 399.0
+			}
+		},
+		{
+			"id": 399.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_entity",
+			"output_label": "实体",
+			"output_name": "entity",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 394.0,
+			"stack_below_id": 404.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 403.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "get_entity_data",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"data_type": "name",
+				"entity": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 399.0,
+			"type": "VALUE",
+			"value_slots": {
+				"entity": 404.0
+			}
+		},
+		{
+			"id": 404.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_entity",
+			"output_label": "实体",
+			"output_name": "entity",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 394.0,
+			"stack_below_id": 405.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 405.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "add_pos3d_to_spos2d",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"spos2d": {
+					"x": 0.0,
+					"y": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 400.0,
+			"type": "VALUE",
+			"value_slots": {
+				"spos2d": 400.0
+			}
+		},
+		{
+			"id": 400.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "get_info_point",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"name": "zd"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 5.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_exit",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a1"
+			},
+			"position": {
+				"x": -761.0,
+				"y": -703.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 6.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 6.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "idle"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 393.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 393.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "create_entity_by_path",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"name": "liudehua",
+				"path": "res://plugins/huru_entity__daliwang/sub/liudehua/entity.tscn"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 7.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_press_input",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"key": 0.0
+			},
+			"position": {
+				"x": -305.0,
+				"y": -440.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 1.0,
+			"inner_block_ids": [
+				77.0,
+				4.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 12.0
+			}
+		},
+		{
+			"id": 12.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "或",
+				"right": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 8.0,
+				"right": 11.0
+			}
+		},
+		{
+			"id": 8.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "idle"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 9.0
+			}
+		},
+		{
+			"id": 9.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 11.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "move"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 10.0
+			}
+		},
+		{
+			"id": 10.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 77.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "turn_by_input",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 4.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 4.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a1"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 417.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 424.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 428.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 435.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 439.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 446.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 456.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 460.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 32.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_exit",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a2"
+			},
+			"position": {
+				"x": -770.0,
+				"y": -1022.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 33.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 33.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "idle"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 406.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 406.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "set_global_magnetism",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"affected_teams": "",
+				"center": {
+					"x": 500.0,
+					"y": 0.0
+				},
+				"duration": 9999.0,
+				"force": {
+					"x": 300.0,
+					"y": 150.0
+				},
+				"mag_inv": true,
+				"name": "万象天引",
+				"range_x1": -1000.0,
+				"range_x2": 1000.0,
+				"range_y1": 0.0,
+				"range_y2": 250.0,
+				"st": -1.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {
+				"affected_teams": 408.0
+			}
+		},
+		{
+			"id": 408.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "get_opponent_team",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 96.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a2",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": 263.48583984375,
+				"y": -230.55908203125
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 114.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a2",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": 263.48583984375,
+				"y": -230.55908203125
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 56.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a4",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": 263.48583984375,
+				"y": 396.986419677734
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 57.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 57.0,
+			"inner_block_ids": [
+				60.0,
+				61.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 83.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 58.0
+			}
+		},
+		{
+			"id": 58.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "val_in_a_and_b",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"a": 6.0,
+				"b": 7.0,
+				"val": 0.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"val": 59.0
+			}
+		},
+		{
+			"id": 59.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_frame_idx",
+			"output_label": "当前帧",
+			"output_name": "frame_idx",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 56.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 83.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "turn_by_input",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 60.0,
+			"inner_block_ids": [
+				119.0,
+				135.0,
+				62.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 63.0
+			}
+		},
+		{
+			"id": 63.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "not_bool",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"bool": false
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"bool": 61.0
+			}
+		},
+		{
+			"id": 61.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "is_press_key",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"key": 0.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 119.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "stop_freemove",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 135.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 135.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "slide",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"g": 0.0,
+				"m": "facing",
+				"r": {
+					"x": 10.0,
+					"y": 0.0
+				},
+				"v": {
+					"x": 1000.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 62.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 62.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a4e"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 34.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_exit",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a3"
+			},
+			"position": {
+				"x": -1368.0,
+				"y": -154.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 35.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 35.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "idle"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 151.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 49.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a3",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": -280.373657226563,
+				"y": 397.126892089844
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 50.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 50.0,
+			"inner_block_ids": [
+				53.0,
+				54.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 111.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 51.0
+			}
+		},
+		{
+			"id": 111.0,
+			"inner_block_ids": [
+				115.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 112.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 112.0
+			}
+		},
+		{
+			"id": 112.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "1"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 116.0
+			}
+		},
+		{
+			"id": 116.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_frame_idx",
+			"output_label": "当前帧",
+			"output_name": "frame_idx",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 49.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 115.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "slide",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"g": 0.0,
+				"m": "facing",
+				"r": {
+					"x": 16.0,
+					"y": 0.0
+				},
+				"v": {
+					"x": 4500.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 53.0,
+			"inner_block_ids": [
+				120.0,
+				131.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 54.0
+			}
+		},
+		{
+			"id": 54.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "is_press_key",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"key": 0.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 120.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "slide",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"g": 0.0,
+				"m": "facing",
+				"r": {
+					"x": 10.0,
+					"y": 0.0
+				},
+				"v": {
+					"x": 1000.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 131.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 131.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a4b"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 51.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "val_in_a_and_b",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"a": 3.0,
+				"b": 3.0,
+				"val": 0.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"val": 95.0
+			}
+		},
+		{
+			"id": 95.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_frame_idx",
+			"output_label": "当前帧",
+			"output_name": "frame_idx",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 49.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 136.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 163.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 164.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {
+				"x": -636.0,
+				"y": 326.5
+			},
+			"source_block_id": 163.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 169.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 170.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {
+				"x": -636.0,
+				"y": 326.5
+			},
+			"source_block_id": 169.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 175.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 176.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {
+				"x": -636.0,
+				"y": 326.5
+			},
+			"source_block_id": 175.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 180.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 187.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 188.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {
+				"x": -636.0,
+				"y": 326.5
+			},
+			"source_block_id": 187.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 192.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 199.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 200.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {
+				"x": -636.0,
+				"y": 326.5
+			},
+			"source_block_id": 199.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 204.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 211.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 212.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {
+				"x": -636.0,
+				"y": 326.5
+			},
+			"source_block_id": 211.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 221.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 228.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 36.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_exit",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a4b"
+			},
+			"position": {
+				"x": -744.0,
+				"y": -7.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 37.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 37.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a4"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 117.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 117.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "start_freemove",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"v": {
+					"x": 600.0,
+					"y": 300.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 229.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {
+				"x": -636.0,
+				"y": 326.5
+			},
+			"source_block_id": 228.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 232.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 470.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_modifier_update",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"interval": 1.0,
+				"mod_type": "Daliwang_fire"
+			},
+			"position": {
+				"x": -1731.35180664063,
+				"y": 220.04443359375
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 471.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 471.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "change_entity_hp",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"hp": -20000.0,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 474.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 472.0
+			}
+		},
+		{
+			"id": 472.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 470.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 474.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "show_info_text",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"color": {
+					"a": 1.0,
+					"b": 1.0,
+					"g": 1.0,
+					"r": 1.0
+				},
+				"text": "灼烧"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 239.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 240.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {
+				"x": -636.0,
+				"y": 326.5
+			},
+			"source_block_id": 239.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 243.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 250.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 251.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {
+				"x": -636.0,
+				"y": 326.5
+			},
+			"source_block_id": 250.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 369.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_exit",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "s2"
+			},
+			"position": {
+				"x": -529.0,
+				"y": 16.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 371.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 371.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "idle"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 372.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 372.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "set_entity_modifiers",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"caster": "",
+				"d": -2.0,
+				"pow": 0.0,
+				"target": "",
+				"type": "customBodyState"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 467.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 373.0
+			}
+		},
+		{
+			"id": 373.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "self_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 467.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "send_private_broadcast",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"data": "114514",
+				"msg": "1919810"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 260.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 261.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {
+				"x": -636.0,
+				"y": 326.5
+			},
+			"source_block_id": 260.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 264.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 101.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a1",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": -299.125732421875,
+				"y": -221.55908203125
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 23.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a1",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": -299.125732421875,
+				"y": -221.55908203125
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 14.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 14.0,
+			"inner_block_ids": [
+				17.0,
+				18.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 43.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 15.0
+			}
+		},
+		{
+			"id": 15.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "val_in_a_and_b",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"a": 5.0,
+				"b": 6.0,
+				"val": 0.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"val": 41.0
+			}
+		},
+		{
+			"id": 43.0,
+			"inner_block_ids": [
+				93.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 92.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 92.0
+			}
+		},
+		{
+			"id": 92.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "1"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 97.0
+			}
+		},
+		{
+			"id": 97.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_frame_idx",
+			"output_label": "当前帧",
+			"output_name": "frame_idx",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 23.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 93.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "slide",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"g": 0.0,
+				"m": "facing",
+				"r": {
+					"x": 16.0,
+					"y": 0.0
+				},
+				"v": {
+					"x": 1300.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 17.0,
+			"inner_block_ids": [
+				82.0,
+				19.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 18.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 18.0
+			}
+		},
+		{
+			"id": 18.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "is_press_key",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"key": 0.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 82.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "turn_by_input",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 19.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 19.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a2"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 41.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_frame_idx",
+			"output_label": "当前帧",
+			"output_name": "frame_idx",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 23.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 145.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -743.0,
+				"y": 168.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 139.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 139.0,
+			"inner_block_ids": [
+				137.0,
+				156.0,
+				154.0,
+				157.0,
+				155.0,
+				138.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 142.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 140.0
+			}
+		},
+		{
+			"id": 140.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "a1"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 141.0
+			}
+		},
+		{
+			"id": 141.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 136.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 142.0,
+			"inner_block_ids": [
+				147.0,
+				158.0,
+				159.0,
+				160.0,
+				161.0,
+				146.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 148.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 143.0
+			}
+		},
+		{
+			"id": 143.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "a2"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 144.0
+			}
+		},
+		{
+			"id": 144.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 145.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 148.0,
+			"inner_block_ids": [
+				153.0,
+				171.0,
+				172.0,
+				173.0,
+				174.0,
+				152.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 177.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 149.0
+			}
+		},
+		{
+			"id": 149.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "a3"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 150.0
+			}
+		},
+		{
+			"id": 150.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 151.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 177.0,
+			"inner_block_ids": [
+				182.0,
+				183.0,
+				184.0,
+				185.0,
+				186.0,
+				181.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 189.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 178.0
+			}
+		},
+		{
+			"id": 178.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "a4b"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 179.0
+			}
+		},
+		{
+			"id": 179.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 180.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 189.0,
+			"inner_block_ids": [
+				194.0,
+				195.0,
+				196.0,
+				197.0,
+				198.0,
+				193.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 190.0
+			}
+		},
+		{
+			"id": 190.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "a4e"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 191.0
+			}
+		},
+		{
+			"id": 191.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 192.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 181.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 180.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 182.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hit_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"ar": 3.0,
+				"bs": 0.0,
+				"cotg": true,
+				"hst": 0.0,
+				"hurt": 0.0,
+				"isgd": true,
+				"ish": false,
+				"knockback_model": "指数阻力",
+				"kr": 10.0,
+				"target": "",
+				"type": "launch",
+				"v": {
+					"x": 800.0,
+					"y": 0.0,
+					"z": 200.0
+				},
+				"va": {
+					"x": 0.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 183.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 181.0
+			}
+		},
+		{
+			"id": 183.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.0300000000006548,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 184.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 185.0
+			}
+		},
+		{
+			"id": 184.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.0799999999999272,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 185.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 186.0
+			}
+		},
+		{
+			"id": 185.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "self_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 186.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 186.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 187.0,
+			"stack_below_id": 181.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 193.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 192.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 194.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hit_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"ar": 3.0,
+				"bs": 0.0,
+				"cotg": true,
+				"hst": 0.0,
+				"hurt": 0.0,
+				"isgd": true,
+				"ish": false,
+				"knockback_model": "指数阻力",
+				"kr": 10.0,
+				"target": "",
+				"type": "launch",
+				"v": {
+					"x": 500.0,
+					"y": 0.0,
+					"z": 220.0
+				},
+				"va": {
+					"x": 0.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 195.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 193.0
+			}
+		},
+		{
+			"id": 195.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.0300000000006548,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 196.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 197.0
+			}
+		},
+		{
+			"id": 196.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.0799999999999272,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 197.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 198.0
+			}
+		},
+		{
+			"id": 197.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "self_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 198.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 198.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 199.0,
+			"stack_below_id": 193.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 152.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 151.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 153.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hit_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"ar": 3.0,
+				"bs": 0.0,
+				"cotg": false,
+				"hst": 0.400000000001455,
+				"hurt": 0.0,
+				"isgd": true,
+				"ish": true,
+				"knockback_model": "指数阻力",
+				"kr": 10.0,
+				"target": "",
+				"type": "push",
+				"v": {
+					"x": 2000.0,
+					"y": 0.0,
+					"z": 250.0
+				},
+				"va": {
+					"x": 0.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 171.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 152.0
+			}
+		},
+		{
+			"id": 171.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.100000000000364,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 172.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 173.0
+			}
+		},
+		{
+			"id": 172.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.200000000000728,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 173.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 174.0
+			}
+		},
+		{
+			"id": 173.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "self_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 174.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 174.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 175.0,
+			"stack_below_id": 152.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 146.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 145.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 147.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hit_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"ar": 3.0,
+				"bs": 0.0,
+				"cotg": false,
+				"hst": 0.450000000000728,
+				"hurt": 0.0,
+				"isgd": true,
+				"ish": false,
+				"knockback_model": "指数阻力",
+				"kr": 10.0,
+				"target": "",
+				"type": "push",
+				"v": {
+					"x": 700.0,
+					"y": 0.0,
+					"z": 150.0
+				},
+				"va": {
+					"x": 0.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 158.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 146.0
+			}
+		},
+		{
+			"id": 158.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.0500000000010914,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 159.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 160.0
+			}
+		},
+		{
+			"id": 159.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.100000000000364,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 160.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 161.0
+			}
+		},
+		{
+			"id": 160.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "self_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 161.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 161.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 163.0,
+			"stack_below_id": 146.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 137.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hit_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"ar": 3.0,
+				"bs": 0.0,
+				"cotg": false,
+				"hst": 0.400000000001455,
+				"hurt": 0.0,
+				"isgd": true,
+				"ish": false,
+				"knockback_model": "指数阻力",
+				"kr": 10.0,
+				"target": "",
+				"type": "push",
+				"v": {
+					"x": 800.0,
+					"y": 0.0,
+					"z": 200.0
+				},
+				"va": {
+					"x": 0.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 156.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 138.0
+			}
+		},
+		{
+			"id": 138.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 136.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 156.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.0500000000010914,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 154.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 157.0
+			}
+		},
+		{
+			"id": 154.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.100000000000364,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 157.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 155.0
+			}
+		},
+		{
+			"id": 155.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 136.0,
+			"stack_below_id": 138.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 157.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "self_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 155.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 38.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_exit",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a4e"
+			},
+			"position": {
+				"x": -536.0,
+				"y": -417.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 39.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 39.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "idle"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 42.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a2",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": 259.799926757813,
+				"y": -227.873138427734
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 84.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 84.0,
+			"inner_block_ids": [
+				88.0,
+				89.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 98.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 85.0
+			}
+		},
+		{
+			"id": 88.0,
+			"inner_block_ids": [
+				90.0,
+				91.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 89.0
+			}
+		},
+		{
+			"id": 89.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "is_press_key",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"key": 0.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 90.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "turn_by_input",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 91.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 91.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a3"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 85.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "val_in_a_and_b",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"a": 4.0,
+				"b": 4.0,
+				"val": 0.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"val": 94.0
+			}
+		},
+		{
+			"id": 94.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_frame_idx",
+			"output_label": "当前帧",
+			"output_name": "frame_idx",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 42.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 98.0,
+			"inner_block_ids": [
+				109.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 99.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 99.0
+			}
+		},
+		{
+			"id": 99.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "compare",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"left": "",
+				"op": "=",
+				"right": "1"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"left": 110.0
+			}
+		},
+		{
+			"id": 110.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_frame_idx",
+			"output_label": "当前帧",
+			"output_name": "frame_idx",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 96.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 109.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "slide",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"g": 0.0,
+				"m": "facing",
+				"r": {
+					"x": 18.0,
+					"y": 0.0
+				},
+				"v": {
+					"x": 1300.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 295.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a2",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": 263.48583984375,
+				"y": -230.55908203125
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 287.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_timer_out",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"cd_id": 1.0
+			},
+			"position": {
+				"x": 793.0,
+				"y": 128.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 288.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 288.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "bind_cd",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"cd_id": 1.0,
+				"slot_id": 1.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 291.0,
+			"inner_block_ids": [
+				299.0,
+				300.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {
+				"x": 1273.79992675781,
+				"y": 92.1268615722656
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 297.0
+			}
+		},
+		{
+			"id": 299.0,
+			"inner_block_ids": [
+				301.0,
+				302.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 300.0
+			}
+		},
+		{
+			"id": 300.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "is_press_key",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"key": 0.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 301.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "turn_by_input",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 302.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 302.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "play_animation",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "a3"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "ACTION",
+			"value_slots": {}
+		},
+		{
+			"id": 297.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "val_in_a_and_b",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"a": 4.0,
+				"b": 4.0,
+				"val": 0.0
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"val": -1.0
+			}
+		},
+		{
+			"id": 309.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "s1",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": 1714.79992675781,
+				"y": -44.8731384277344
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 342.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_animation_playing",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"anim_name": "s1",
+				"frame_type": "动画帧"
+			},
+			"position": {
+				"x": 1714.79992675781,
+				"y": -44.8731384277344
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 213.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "when_attack",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {
+				"x": -1352.0,
+				"y": 214.0
+			},
+			"source_block_id": -1.0,
+			"stack_below_id": 214.0,
+			"type": "EVENT",
+			"value_slots": {}
+		},
+		{
+			"id": 214.0,
+			"inner_block_ids": [
+				267.0,
+				268.0,
+				269.0,
+				273.0,
+				274.0,
+				270.0,
+				468.0,
+				266.0,
+				265.0,
+				275.0
+			],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "if_condition",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"condition": true
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "CONDITION",
+			"value_slots": {
+				"condition": 271.0
+			}
+		},
+		{
+			"id": 271.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "a_front_b",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"a": "",
+				"b": "a4_"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {
+				"a": 272.0
+			}
+		},
+		{
+			"id": 272.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_abox_name",
+			"output_label": "攻击框名",
+			"output_name": "abox_name",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 213.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 265.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 264.0,
+			"stack_below_id": 275.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 266.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 264.0,
+			"stack_below_id": 265.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 267.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hit_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"ar": 3.0,
+				"bs": 0.0,
+				"cotg": true,
+				"hst": 0.400000000001455,
+				"hurt": 0.0,
+				"isgd": true,
+				"ish": false,
+				"knockback_model": "指数阻力",
+				"kr": 10.0,
+				"target": "",
+				"type": "push",
+				"v": {
+					"x": 0.0,
+					"y": 0.0,
+					"z": 60.0
+				},
+				"va": {
+					"x": 0.0,
+					"y": 0.0,
+					"z": 0.0
+				}
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 268.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 265.0
+			}
+		},
+		{
+			"id": 268.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.0100000000002183,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 269.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 270.0
+			}
+		},
+		{
+			"id": 269.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "hitstop_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.0200000000004366,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 273.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 266.0
+			}
+		},
+		{
+			"id": 270.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "self_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 468.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 273.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "magnetism_entity",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"d": 0.0300000000006548,
+				"mpos": {
+					"x": 0.0,
+					"y": 0.0
+				},
+				"spe": {
+					"x": 2000.0,
+					"y": 1600.0
+				},
+				"st": 2.0,
+				"target": ""
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 274.0,
+			"type": "ACTION",
+			"value_slots": {
+				"mpos": 275.0,
+				"target": 274.0
+			}
+		},
+		{
+			"id": 274.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 213.0,
+			"stack_below_id": 270.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 275.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "now_pos2d",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		},
+		{
+			"id": 468.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": false,
+			"name": "set_entity_modifiers",
+			"output_label": "",
+			"output_name": "",
+			"output_type": "",
+			"params": {
+				"caster": "",
+				"d": 3.0,
+				"pow": 1.0,
+				"target": "",
+				"type": "Daliwang_fire"
+			},
+			"position": {},
+			"source_block_id": -1.0,
+			"stack_below_id": 266.0,
+			"type": "ACTION",
+			"value_slots": {
+				"target": 469.0
+			}
+		},
+		{
+			"id": 469.0,
+			"inner_block_ids": [],
+			"inner_else_ids": [],
+			"is_var_ref": true,
+			"name": "_var_ref_target",
+			"output_label": "目标",
+			"output_name": "target",
+			"output_type": "node",
+			"params": {},
+			"position": {},
+			"source_block_id": 213.0,
+			"stack_below_id": -1.0,
+			"type": "VALUE",
+			"value_slots": {}
+		}
+	],
+	"events": {
+		"rows": [
+			{
+				"block_name": "when_animation_playing",
+				"children": [
+					{
+						"block_name": "if_condition",
+						"children": [
+							{
+								"block_name": "tween_property",
+								"children": [],
+								"exprs": {
+									"target": "self_entity()"
+								},
+								"params": {
+									"delay": null,
+									"dur": 0.5,
+									"ease": "线性",
+									"prop": "modulate:a",
+									"target": "",
+									"to": 0.0
+								}
+							},
+							{
+								"block_name": "tween_property",
+								"children": [],
+								"exprs": {
+									"target": "self_entity()"
+								},
+								"params": {
+									"delay": 1.0,
+									"dur": 0.5,
+									"ease": "线性",
+									"prop": "modulate:a",
+									"target": "",
+									"to": 255.0
+								}
+							}
+						],
+						"enabled": false,
+						"exprs": {
+							"condition": "frame_idx==1"
+						},
+						"params": {
+							"condition": true
+						}
+					},
+					{
+						"block_name": "spawn_afterimage",
+						"children": [],
+						"enabled": false,
+						"exprs": {},
+						"params": {
+							"color": {
+								"a": 1.0,
+								"b": 1.0,
+								"g": 1.0,
+								"r": 1.0
+							},
+							"fade": 0.5,
+							"hold": 0.0
+						}
+					},
+					{
+						"block_name": "if_condition",
+						"children": [
+							{
+								"block_name": "if_condition",
+								"children": [
+									{
+										"block_name": "spawn_cancel_white",
+										"children": [],
+										"exprs": {},
+										"params": {}
+									},
+									{
+										"block_name": "play_animation",
+										"children": [],
+										"exprs": {},
+										"params": {
+											"anim_name": "idle"
+										}
+									},
+									{
+										"block_name": "stop_slide",
+										"children": [],
+										"exprs": {},
+										"params": {}
+									}
+								],
+								"exprs": {
+									"condition": "is_moving()"
+								},
+								"params": {
+									"condition": true
+								}
+							}
+						],
+						"exprs": {
+							"condition": "frame_idx==6"
+						},
+						"params": {
+							"condition": true
+						}
+					}
+				],
+				"enabled": true,
+				"exprs": {},
+				"id": 1000.0,
+				"params": {
+					"anim_name": "s1",
+					"frame_type": "动画帧"
+				}
+			}
+		]
+	},
+	"run_mode": "both",
+	"version": 3
+}

@@ -1,0 +1,7 @@
+# 不分发原图集、导入缓存和备份
+atlas/
+*.uid
+*.import
+*.bak*
+*.backup*
+*.sync-conflict-*
