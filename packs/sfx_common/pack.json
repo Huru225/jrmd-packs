@@ -1,0 +1,10 @@
+{
+  "id": "huru_audio:sfx_common",
+  "name": "通用打击音效",
+  "authors": ["Huru225"],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "通用音效",
+  "types": ["audio"],
+  "optional": true
+}
