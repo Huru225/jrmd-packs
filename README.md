@@ -13,3 +13,5 @@
 改包请升 `version_code`。包目录内容哈希会写进索引，客户端装完比对。
 
 包目录可放 `.jrmdignore`（类似 `.gitignore`，支持 `#` 注释、`!` 反选、结尾 `/` 只匹配目录、`*` / `**` / `?`）；命中的文件不进哈希、校验、打包与安装，例如排除 `atlas/`、`*.bak_launch`。`pack.json` 与 `.jrmdignore` 本身不会被忽略。
+
+未发布的草稿包：把 `pack.json` 改名为 `pack.draft.json`，扫描只认 `pack.json`，不会进工坊；发布时改回 `pack.json` 并确认 `id` 不与已有包重复。
