@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Texture2D" path="res://plugins/huru_stage__duel/bg.png" id="1_7xmtb"]
-[ext_resource type="Script" path="res://stages/stage.gd" id="2_1m284"]
+[ext_resource type="Script" path="res://content/stages/stage.gd" id="2_1m284"]
 [ext_resource type="Texture2D" path="res://plugins/huru_stage__duel/3.png" id="3_mcrpo"]
 [ext_resource type="Texture2D" path="res://plugins/huru_stage__duel/2.png" id="4_aph1p"]
 [ext_resource type="Texture2D" path="res://plugins/huru_stage__duel/1.png" id="5_44mhc"]

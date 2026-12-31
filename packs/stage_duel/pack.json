@@ -6,8 +6,8 @@
     {"name": "KiHan", "role": "场景素材原作"},
     {"name": "Huru225", "role": "移植与封装"}
   ],
-  "version_code": 3,
-  "version_name": "1.0.2",
+  "version_code": 4,
+  "version_name": "1.0.3",
   "description": "KiHan 经典舞台",
   "abi": 1,
   "types": ["stage"],
