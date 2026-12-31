@@ -1,0 +1,48 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="PackedScene" path="res://content/entities/base/effects/effects_base.tscn" id="1_dfgus"]
+[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-000.png" id="2_ocbmy"]
+[ext_resource type="Script" path="res://plugins/huru_entity__jieshu_san/blunt/effects_base.gd" id="9_wr6e6"]
+[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-001.png" id="3_0oucp"]
+[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-002.png" id="4_2m4dd"]
+[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-003.png" id="5_uilvk"]
+[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-004.png" id="6_h11ql"]
+[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-005.png" id="7_rawd5"]
+[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-006.png" id="8_dl0uu"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gd1rb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ocbmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_0oucp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2m4dd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_uilvk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_h11ql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_rawd5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_dl0uu")
+}],
+"loop": false,
+"name": &"default",
+"speed": 30.0
+}]
+
+[node name="EffectsBase" instance=ExtResource("1_dfgus")]
+script = ExtResource("9_wr6e6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." index="0"]
+position = Vector2(9, 3)
+scale = Vector2(1.36232, 1.36232)
+sprite_frames = SubResource("SpriteFrames_gd1rb")

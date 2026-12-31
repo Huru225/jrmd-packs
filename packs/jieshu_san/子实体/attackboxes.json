@@ -1,0 +1,154 @@
+{
+	"attackboxes": [
+		{
+			"bind_animation": "attack",
+			"bind_ticks": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7
+			],
+			"box_id": "box_1776141533.517_655",
+			"box_name": "attack",
+			"tick_configs": {
+				"0": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 100,
+						"y": 100,
+						"z": 100
+					}
+				},
+				"1": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 100,
+						"y": 100,
+						"z": 100
+					}
+				},
+				"2": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 100,
+						"y": 100,
+						"z": 100
+					}
+				},
+				"3": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 500,
+						"y": 200,
+						"z": 200
+					}
+				},
+				"4": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 500,
+						"y": 200,
+						"z": 200
+					}
+				},
+				"5": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": -150,
+						"z": 0
+					},
+					"size": {
+						"x": 800,
+						"y": 800,
+						"z": 500
+					}
+				},
+				"6": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": -150,
+						"z": 0
+					},
+					"size": {
+						"x": 800,
+						"y": 800,
+						"z": 500
+					}
+				},
+				"7": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": -150,
+						"z": 0
+					},
+					"size": {
+						"x": 800,
+						"y": 800,
+						"z": 500
+					}
+				}
+			},
+			"tick_hz": 30,
+			"tick_span": 1,
+			"time_base": "tick"
+		}
+	],
+	"tick_hz": 30,
+	"time_base": "tick"
+}

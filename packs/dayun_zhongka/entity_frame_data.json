@@ -1,0 +1,82 @@
+{
+	"animation_data": {
+		"attack": {
+			"0": {
+				"anchor_point": {
+					"x": 480,
+					"y": 160
+				},
+				"frame_index": 0,
+				"hurtboxes_data": [
+					{
+						"hurtbox_id": 1,
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": 0,
+						"scale": {
+							"x": 1.0,
+							"y": 1.0,
+							"z": 1.0
+						},
+						"shape_type": "rectangle",
+						"size": {
+							"x": 20.0,
+							"y": 20.0,
+							"z": 50.0
+						}
+					},
+					{
+						"hurtbox_id": 2,
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": 0,
+						"scale": {
+							"x": 1.0,
+							"y": 1.0,
+							"z": 1.0
+						},
+						"shape_type": "rectangle",
+						"size": {
+							"x": 20.0,
+							"y": 20.0,
+							"z": 50.0
+						}
+					},
+					{
+						"hurtbox_id": 3,
+						"position": {
+							"x": 0.0,
+							"y": 0.0,
+							"z": 0.0
+						},
+						"rotation": 0,
+						"scale": {
+							"x": 1.0,
+							"y": 1.0,
+							"z": 1.0
+						},
+						"shape_type": "rectangle",
+						"size": {
+							"x": 20.0,
+							"y": 20.0,
+							"z": 50.0
+						}
+					}
+				]
+			}
+		}
+	},
+	"animation_global_anchors": {
+		"attack": null
+	},
+	"entity_scene_path": "res://plugins/huru_entity__dayun_zhongka/entity.tscn",
+	"save_time": "2026-04-12T08:59:12",
+	"time_base": "tick",
+	"tick_hz": 30
+}

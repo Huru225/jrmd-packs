@@ -1,0 +1,20 @@
+{
+  "id": "huru_entity:jieshu_san",
+  "name": "解术·散",
+  "authors": [
+    "Huru225"
+  ],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "秘卷：解术·散（放出两段冲击，击退并造成伤害，自带打击特效）",
+  "abi": 1,
+  "format": 1,
+  "types": [
+    "scroll"
+  ],
+  "icon": "portraits/icon_idle.png",
+  "market": {
+    "cover": "portraits/icon_idle.png"
+  },
+  "optional": true
+}

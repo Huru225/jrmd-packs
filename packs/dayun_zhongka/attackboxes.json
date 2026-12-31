@@ -1,0 +1,120 @@
+{
+	"attackboxes": [
+		{
+			"bind_animation": "attack",
+			"bind_ticks": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			],
+			"box_id": "box_1775955562.434_735",
+			"box_name": "attack",
+			"tick_configs": {
+				"0": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 1000,
+						"y": 400,
+						"z": 200
+					}
+				},
+				"1": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 1000,
+						"y": 400,
+						"z": 200
+					}
+				},
+				"2": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 1000,
+						"y": 400,
+						"z": 200
+					}
+				},
+				"3": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 1000,
+						"y": 400,
+						"z": 200
+					}
+				},
+				"4": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 1000,
+						"y": 400,
+						"z": 200
+					}
+				},
+				"5": {
+					"pivot_offset": {
+						"x": 0,
+						"y": 0
+					},
+					"position": {
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"size": {
+						"x": 1000,
+						"y": 400,
+						"z": 200
+					}
+				}
+			},
+			"tick_hz": 30,
+			"tick_span": 1,
+			"time_base": "tick"
+		}
+	],
+	"tick_hz": 30,
+	"time_base": "tick"
+}

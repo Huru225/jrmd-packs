@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://content/entities/base/animated_sprite_2d_entity.tscn" id="1_mg2bi"]
+[ext_resource type="Script" path="res://plugins/huru_entity__jieshu_san/entity.gd" id="2_ditwx"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_80dgn"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"attack",
+"speed": 5.0
+}]
+
+[node name="Entity" instance=ExtResource("1_mg2bi")]
+script = ExtResource("2_ditwx")
+
+[node name="AnimatedSprite2D" parent="Visuals/VisualGroup" index="0"]
+sprite_frames = SubResource("SpriteFrames_80dgn")
+animation = &"attack"
