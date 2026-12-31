@@ -1,0 +1,18 @@
+{
+  "id": "huru_effect:fx_common",
+  "name": "通用特效",
+  "authors": [
+    "Huru225"
+  ],
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "description": "通用特效：bladeLight、blunt、hardCollision、common",
+  "abi": 1,
+  "types": [
+    "effect"
+  ],
+  "path_aliases": {
+    "res://content/entities/base/effects/fx_common/": "huru_effect:fx_common"
+  },
+  "optional": true
+}
