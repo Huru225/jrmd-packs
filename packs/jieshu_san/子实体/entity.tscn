@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="PackedScene" path="res://content/entities/base/animated_sprite_2d_entity.tscn" id="1_q7txn"]
-[ext_resource type="Script" path="res://plugins/huru_entity__jieshu_san/子实体/entity.gd" id="2_651ls"]
+[ext_resource type="Script" path="res://content/entities/解术_散/子实体/entity.gd" id="2_651ls"]
 [ext_resource type="Texture2D" path="res://content/ui/empty.png" id="2_y2p1g"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_d8hgw"]

@@ -1,7 +1,7 @@
 extends AnimatedSprite2DEntity
 
 func _ready():
-	res_path = "res://plugins/huru_entity__jieshu_san/main.tres"
+	res_path = "res://content/entities/解术_散/main.tres"
 	enable_wall_collision = false
 	scroll_summon_cd = 25
 	super._ready()
@@ -10,7 +10,7 @@ func _ready():
 func _post_init():
 	var cfg = EntityManager.EntityConfig.new(
 		name + "_子实体1",
-		"res://plugins/huru_entity__jieshu_san/子实体/entity.tscn",
+		"res://content/entities/解术_散/子实体/entity.tscn",
 		get_2d_pos(),
 		team_id,
 		facing_direction
@@ -22,7 +22,7 @@ func _post_init():
 
 	var cfg2 = EntityManager.EntityConfig.new(
 		name + "_子实体2",
-		"res://plugins/huru_entity__jieshu_san/子实体/entity.tscn",
+		"res://content/entities/解术_散/子实体/entity.tscn",
 		get_2d_pos(),
 		team_id,
 		facing_direction

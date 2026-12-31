@@ -4,14 +4,17 @@
   "authors": [
     "Huru225"
   ],
-  "version_code": 1,
-  "version_name": "1.0.0",
+  "version_code": 2,
+  "version_name": "1.0.1",
   "description": "大力王人物包",
   "abi": 1,
   "format": 1,
   "types": [
     "character"
   ],
+  "path_aliases": {
+    "res://content/entities/Daliwang/": "huru_entity:daliwang"
+  },
   "icon": "portraits/icon_idle.png",
   "market": {
     "cover": "portraits/icon_idle.png"

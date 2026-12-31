@@ -4358,7 +4358,7 @@
 		"substitution ": null,
 		"summon": null
 	},
-	"entity_scene_path": "res://plugins/huru_entity__daliwang/entity.tscn",
+	"entity_scene_path": "res://content/entities/Daliwang/entity.tscn",
 	"handle_size": 12.0,
 	"save_time": "2026-12-07T04:02:21"
 }

@@ -1,14 +1,14 @@
 [gd_scene load_steps=11 format=3]
 
 [ext_resource type="PackedScene" path="res://content/entities/base/effects/effects_base.tscn" id="1_dfgus"]
-[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-000.png" id="2_ocbmy"]
-[ext_resource type="Script" path="res://plugins/huru_entity__jieshu_san/blunt/effects_base.gd" id="9_wr6e6"]
-[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-001.png" id="3_0oucp"]
-[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-002.png" id="4_2m4dd"]
-[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-003.png" id="5_uilvk"]
-[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-004.png" id="6_h11ql"]
-[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-005.png" id="7_rawd5"]
-[ext_resource type="Texture2D" path="res://plugins/huru_entity__jieshu_san/blunt/hit-effect-blunt-006.png" id="8_dl0uu"]
+[ext_resource type="Texture2D" path="res://content/entities/解术_散/blunt/hit-effect-blunt-000.png" id="2_ocbmy"]
+[ext_resource type="Script" path="res://content/entities/解术_散/blunt/effects_base.gd" id="9_wr6e6"]
+[ext_resource type="Texture2D" path="res://content/entities/解术_散/blunt/hit-effect-blunt-001.png" id="3_0oucp"]
+[ext_resource type="Texture2D" path="res://content/entities/解术_散/blunt/hit-effect-blunt-002.png" id="4_2m4dd"]
+[ext_resource type="Texture2D" path="res://content/entities/解术_散/blunt/hit-effect-blunt-003.png" id="5_uilvk"]
+[ext_resource type="Texture2D" path="res://content/entities/解术_散/blunt/hit-effect-blunt-004.png" id="6_h11ql"]
+[ext_resource type="Texture2D" path="res://content/entities/解术_散/blunt/hit-effect-blunt-005.png" id="7_rawd5"]
+[ext_resource type="Texture2D" path="res://content/entities/解术_散/blunt/hit-effect-blunt-006.png" id="8_dl0uu"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_gd1rb"]
 animations = [{

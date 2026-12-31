@@ -1580,7 +1580,7 @@
 			"output_type": "",
 			"params": {
 				"name": "liudehua",
-				"path": "res://plugins/huru_entity__daliwang/sub/liudehua/entity.tscn"
+				"path": "res://content/entities/Daliwang/sub/liudehua/entity.tscn"
 			},
 			"position": {},
 			"source_block_id": -1.0,

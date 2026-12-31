@@ -1,13 +1,13 @@
 extends AnimatedSprite2DEntity
 
 func _ready():
-	res_path = "res://plugins/huru_entity__jieshu_san/子实体/main.tres"
+	res_path = "res://content/entities/解术_散/子实体/main.tres"
 	enable_wall_collision = false
 	scroll_summon_cd = 20
 	super._ready()
 	invincible = true
 	effects_container.register_effects({
-		"blunt": preload("res://plugins/huru_entity__jieshu_san/blunt/effects_base.tscn"),
+		"blunt": preload("res://content/entities/解术_散/blunt/effects_base.tscn"),
 	})
 
 func _post_init():

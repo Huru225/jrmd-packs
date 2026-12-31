@@ -1,8 +1,8 @@
 [gd_scene format=3]
 
 [ext_resource type="PackedScene" path="res://content/entities/base/animated_sprite_2d_entity.tscn" id="1_uw6u2"]
-[ext_resource type="Script" path="res://plugins/huru_entity__daliwang/sub/liudehua/entity.gd" id="2_25v4e"]
-[ext_resource type="Texture2D" path="res://plugins/huru_entity__daliwang/sub/liudehua/img.png" id="3_jbmxv"]
+[ext_resource type="Script" path="res://content/entities/Daliwang/sub/liudehua/entity.gd" id="2_25v4e"]
+[ext_resource type="Texture2D" path="res://content/entities/Daliwang/sub/liudehua/img.png" id="3_jbmxv"]
 [ext_resource type="Texture2D" path="res://content/ui/empty.png" id="4_kogbi"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_66p0v"]

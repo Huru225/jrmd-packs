@@ -12,7 +12,7 @@
 			"rotation": 0,
 			"scale_x": 2,
 			"scale_y": 2,
-			"scene_path": "res://plugins/huru_entity__daliwang/eff/effects_base.tscn",
+			"scene_path": "res://content/entities/Daliwang/eff/effects_base.tscn",
 			"x": -24,
 			"y": -88,
 			"z_offset": 1

@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="PackedScene" path="res://content/entities/base/animated_sprite_2d_entity.tscn" id="1_mg2bi"]
-[ext_resource type="Script" path="res://plugins/huru_entity__jieshu_san/entity.gd" id="2_ditwx"]
+[ext_resource type="Script" path="res://content/entities/解术_散/entity.gd" id="2_ditwx"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_80dgn"]
 animations = [{

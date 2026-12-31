@@ -9,4 +9,4 @@ max_health = 1.0
 move_speed_x = 300.0
 move_speed_z = 150.0
 substitution_distance = 500.0
-floder_path = "res://plugins/huru_entity__jieshu_san/子实体/"
+floder_path = "res://content/entities/解术_散/子实体/"
