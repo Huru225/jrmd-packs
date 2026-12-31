@@ -2,8 +2,8 @@
   "id": "huru_audio:sfx_common",
   "name": "通用音效",
   "authors": ["Huru225"],
-  "version_code": 1,
-  "version_name": "1.0.0",
+  "version_code": 2,
+  "version_name": "1.1.0",
   "description": "通用音效",
   "types": ["audio"],
   "optional": true
