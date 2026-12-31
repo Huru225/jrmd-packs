@@ -27,9 +27,11 @@
 | `winner_decided` | 胜负已分 | `h_01` / `h_02`（随机） |
 | `load_complete` | 加载完成 | `a_01` / `a_02`（随机） |
 
-## 安装位置
+## 分类与安装位置
 
-分类是「音频」，安装窗推荐位置 `res://plugins`
+分类是「音频 / 语音播报」，安装窗推荐位置 `res://content/audio/voice_announcement`
+
+装完不会自动写进 `data/voice_packs.json`（不替玩家注册）。要用时在游戏里打开「假人慢打」插件菜单 →「编辑」→「内容注册表」→「语音播报」→「新增条目」，id 填 `huru_audio:voice_hashirama`（或安装目录名），点「设为默认」并保存，重开游戏生效。
 
 ## 依赖
 
