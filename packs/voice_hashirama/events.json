@@ -1,0 +1,124 @@
+{
+	"version": 3,
+	"events": {
+		"round_1": {
+			"bus": "VO",
+			"text": "第一回合",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_c.wav"
+				}
+			],
+			"duck": ""
+		},
+		"round_2": {
+			"bus": "VO",
+			"text": "第二回合",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_d.wav"
+				}
+			],
+			"duck": ""
+		},
+		"round_3": {
+			"bus": "VO",
+			"text": "第三回合",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_e.wav"
+				}
+			],
+			"duck": ""
+		},
+		"round_4": {
+			"bus": "VO",
+			"text": "第四回合",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_f.wav"
+				}
+			],
+			"duck": ""
+		},
+		"round_5": {
+			"bus": "VO",
+			"text": "第五回合",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_g_01.wav"
+				}
+			],
+			"duck": ""
+		},
+		"round_final": {
+			"bus": "VO",
+			"text": "最终回合",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_g_02.wav"
+				}
+			],
+			"duck": ""
+		},
+		"battle_start": {
+			"bus": "VO",
+			"text": "战斗开始",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_b.wav"
+				}
+			],
+			"duck": ""
+		},
+		"victory": {
+			"bus": "VO",
+			"text": "胜利",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_i.wav"
+				}
+			],
+			"duck": ""
+		},
+		"victory_perfect": {
+			"bus": "VO",
+			"text": "完美胜利",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_j.wav"
+				}
+			],
+			"duck": ""
+		},
+		"winner_decided": {
+			"bus": "VO",
+			"text": "胜负已分",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_h_01.wav"
+				},
+				{
+					"file": "pvp_ui_hashirama_h_02.wav"
+				}
+			],
+			"mode": "random",
+			"duck": ""
+		},
+		"load_complete": {
+			"bus": "VO",
+			"text": "加载完成",
+			"variants": [
+				{
+					"file": "pvp_ui_hashirama_a_01.wav"
+				},
+				{
+					"file": "pvp_ui_hashirama_a_02.wav"
+				}
+			],
+			"mode": "random",
+			"duck": ""
+		}
+	},
+	"ducks": {}
+}

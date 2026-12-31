@@ -1,0 +1,5 @@
+# 不分发导入缓存和备份
+*.uid
+*.import
+*.sync-conflict-*
+*.bak*
